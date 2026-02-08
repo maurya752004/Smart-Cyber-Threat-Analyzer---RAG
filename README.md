@@ -440,7 +440,7 @@ For questions or issues:
 
 *A complete, offline-ready cyber threat intelligence system combining semantic search with retrieval-augmented generation.*
 
-**Total Development**: 4 Days  
+ 
 **Code Size**: ~1,500 lines  
 **Documentation**: ~2,000 lines  
 **Models**: Fully integrated  
