@@ -1,0 +1,156 @@
+================================================================================
+THREAT INTELLIGENCE ANALYSIS REPORT
+================================================================================
+
+📋 Query: What is a DDoS attack?
+🕐 Generated: 2026-02-05T20:55:33.551630
+🎯 Relevant Threats Found: 3
+
+--------------------------------------------------------------------------------
+THREAT SOURCES (Retrieved from Database)
+--------------------------------------------------------------------------------
+
+1. Distributed Denial of Service
+   • Type: DDoS
+   • Risk Level: Critical
+   • Relevance Score: 62.16%
+
+2. Distributed Denial of Service
+   • Type: DDoS
+   • Risk Level: Critical
+   • Relevance Score: 62.16%
+
+3. Distributed Denial of Service
+   • Type: DDoS
+   • Risk Level: Critical
+   • Relevance Score: 62.16%
+
+================================================================================
+📋 EXECUTIVE SUMMARY
+================================================================================
+
+to target resources or infrastructure.
+
+Threat 2:  Name: Distributed Denial of Service
+
+Name: Distributed Denial of Service  Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks can be directed against targets or infrastructure. This attack can be directed to a single website.
+
+Threat 3:  Name: Distributed Denial of Service
+
+Name: Distributed Denial of Service  Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks can be directed against targets or infrastructure. This attack can be directed to a single website.
+
+Threat 4:  Name: Distributed Denial of Service
+
+Name: Distributed Denial of Service  Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks can be directed against targets or infrastructure. This attack can be directed to a single website.
+
+Threat 5:  Name: Distributed Denial of Service
+
+Name: Distributed Denial of Service  Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks can be directed against targets or infrastructure. This attack can be directed to a single website.
+
+Threat 6:
+
+================================================================================
+⚠️  THREAT IMPACT ASSESSMENT
+================================================================================
+
+.
+
+Threat 2:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 3:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 4:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 5:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 6:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 7:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 8:  Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by
+
+================================================================================
+🛡️  MITIGATION STRATEGIES
+================================================================================
+
+uring.
+
+Threat 2:  Name: DDoS-Ransomware
+
+Type: DDoS
+
+Threat: DDoS-Ransomware
+
+Description: DDoS-Ransomware is a form of distributed denial of service attack designed to steal data and take it to the attacker's home or workstation. DDoS-Ransomware is often used to take advantage of the fact that the data is shared between multiple computers. The attacker may also steal the data for a ransom.
+
+Threat 3:  Name: DDoS-DDoS
+
+Type: DDoS
+
+Threat: DDoS-DDoS
+
+Description: DDoS-DDoS is a form of distributed denial of service attack designed to steal data and take it to the attacker's home or workstation. DDoS-DDoS is often used to take advantage of the fact that the data is shared between multiple computers. The attacker may also steal the data for a ransom. Mitigation: Deploy DDoS mitigation, rate limiting, and turing.
+
+Threat 4:  Name: DDoS-Virus
+
+Type: DDoS
+
+Threat: DDoS-Virus
+
+Description: DDoS-Virus is a form of distributed denial of service attack designed to steal data and take it to the attacker's home or workstation. DDoS-Virus is often used to take advantage of the fact that the data is shared between multiple computers. The attacker may also steal the data for a ransom.
+
+Threat 5:  Name: DDoS-Virus
+
+Type: DDoS
+
+Threat: DDoS-Virus
+
+Description: DDoS-Virus is a form of distributed denial of service attack designed to steal data and take it to the attacker's home or workstation. DDoS-Virus is often used to take advantage of the fact that the data is shared between multiple
+
+================================================================================
+END OF REPORT
+================================================================================

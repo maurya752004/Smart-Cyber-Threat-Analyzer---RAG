@@ -1,0 +1,314 @@
+================================================================================
+THREAT INTELLIGENCE ANALYSIS REPORT
+================================================================================
+
+📋 Query: How does brute force attack work?
+🕐 Generated: 2026-02-05T21:48:59.680814
+🎯 Relevant Threats Found: 3
+
+--------------------------------------------------------------------------------
+THREAT SOURCES (Retrieved from Database)
+--------------------------------------------------------------------------------
+
+1. SSH Brute Force Attack
+   • Type: SSH-Patator
+   • Risk Level: High
+   • Relevance Score: 47.00%
+
+2. SSH Brute Force Attack
+   • Type: SSH-Patator
+   • Risk Level: High
+   • Relevance Score: 47.00%
+
+3. SSH Brute Force Attack
+   • Type: SSH-Patator
+   • Risk Level: High
+   • Relevance Score: 47.00%
+
+================================================================================
+📋 EXECUTIVE SUMMARY
+================================================================================
+
+sa, etc. 
+
+Threat 2:
+
+Name: SSH Brutus Attack
+
+Name: SSH Brutus Attack Type: Brutus
+
+Threat: Low
+
+Description: Automated brute force attack against SSH (Secure Shell) servers attempting to compromise remote access credentials....
+
+Threat 3:
+
+Name: SSH Brutus Attack
+
+Name: SSH Brutus Attack Type: Brutus
+
+Threat: Low
+
+Description: Automated brute force attack against SSH (Secure Shell) servers attempting to compromise remote access credentials....
+
+Threat 4:
+
+Name: SSH Brutus Attack
+
+Name: SSH Brutus Attack Type: Brutus
+
+Threat: Low
+
+Description: Automated brute force attack against SSH (Secure Shell) servers attempting to compromise remote access credentials....
+
+Threat 5:
+
+Name: SSH Brutus Attack
+
+Name: SSH Brutus Attack Type: Brutus
+
+Threat: Low
+
+Description: Automated brute force attack against SSH (Secure Shell) servers attempting to compromise remote access credentials....
+
+Threat 6:
+
+Name: SSH Brutus Attack
+
+Name: SSH Brutus Attack Type: Brutus
+
+Threat:
+
+================================================================================
+⚠️  THREAT IMPACT ASSESSMENT
+================================================================================
+
+iller: How do I stop brute force attack?
+
+
+Threat 2:  Name: SSH Password attack
+
+Threat 3:  Name: SSH Key attack
+
+Threat 4:  Name: SSH Key Attack
+
+Threat 5:  Name: SSH Key Attack
+
+Thriller: How do I stop password attack?
+
+
+Threat 6:  Name: SSH Key Attack
+
+Thriller: How do I stop password attack?
+
+
+Threat 7:  Name: SSH Key Attack
+
+Thriller: How do I stop password attack?
+
+
+Threat 8:  Name: SSH Key Attack
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How do I stop password attack?
+
+
+Thriller: How
+
+================================================================================
+🛡️  MITIGATION STRATEGIES
+================================================================================
+
+umeric:
+
+Threat 3:
+
+Threat 4:
+
+Threat 5:
+
+Threat 6:
+
+Threat 7:
+
+Threat 8:
+
+Threat 9:
+
+Threat 10:
+
+Threat 11:
+
+Threat 12:
+
+Threat 13:
+
+Threat 14:
+
+Threat 15:
+
+Threat 16:
+
+Threat 17:
+
+Threat 18:
+
+Threat 19:
+
+Threat 20:
+
+Threat 21:
+
+Threat 22:
+
+Threat 23:
+
+Threat 24:
+
+Threat 25:
+
+Threat 26:
+
+Threat 27:
+
+Threat 28:
+
+Threat 29:
+
+Threat 30:
+
+Threat 31:
+
+Threat 32:
+
+Threat 33:
+
+Threat 34:
+
+Threat 35:
+
+Threat 36:
+
+Threat 37:
+
+Threat 38:
+
+Threat 39:
+
+Threat 40:
+
+Threat 41:
+
+Threat 42:
+
+Threat 43:
+
+Threat 44:
+
+Threat 45:
+
+Threat 46:
+
+Threat 47:
+
+Threat 48:
+
+Threat 49:
+
+Threat 50:
+
+Threat 51:
+
+Threat 52:
+
+Threat 53:
+
+Threat 54:
+
+Threat 55:
+
+Threat 56:
+
+Threat 57:
+
+Threat 58:
+
+Threat 59:
+
+Threat 60:
+
+Threat 61:
+
+Threat 62:
+
+Threat 63:
+
+Threat 64:
+
+Threat 65:
+
+Threat 66:
+
+Threat 67:
+
+Threat 68:
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,334 @@
+================================================================================
+THREAT INTELLIGENCE ANALYSIS REPORT
+================================================================================
+
+📋 Query: What is an SQL Injection attack?
+🕐 Generated: 2026-02-05T21:39:39.529257
+🎯 Relevant Threats Found: 3
+
+--------------------------------------------------------------------------------
+THREAT SOURCES (Retrieved from Database)
+--------------------------------------------------------------------------------
+
+1. Web Attack � Sql Injection
+   • Type: Web Attack � Sql Injection
+   • Risk Level: Unknown
+   • Relevance Score: 56.11%
+
+2. Web Attack � Sql Injection
+   • Type: Web Attack � Sql Injection
+   • Risk Level: Unknown
+   • Relevance Score: 56.11%
+
+3. Web Attack � Sql Injection
+   • Type: Web Attack � Sql Injection
+   • Risk Level: Unknown
+   • Relevance Score: 56.11%
+
+================================================================================
+📋 EXECUTIVE SUMMARY
+================================================================================
+
+has been done
+
+Threat 4:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 5:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 6:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 7:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 8:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 9:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 10:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 11:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 12:
+
+Name: SQL Injection
+
+Type: SQL Injection
+
+Threat: Unknown
+
+Threat 13:
+
+Name: SQL Injection
+
+Type: SQL In
+
+================================================================================
+⚠️  THREAT IMPACT ASSESSMENT
+================================================================================
+
+ability impact
+
+- Impact on system integrity
+
+- Impact on system performance
+
+- Impact on system reliability
+
+- Impact on system integrity
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system security
+
+- Impact on system
+
+================================================================================
+🛡️  MITIGATION STRATEGIES
+================================================================================
+
+------------
+
+Threat 4:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 5:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 6:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 7:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 8:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 9:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 10:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 11:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 12:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 13:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 14:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � Sql Injection
+
+Threat: Unknown
+
+Threat 15:
+
+Name: Web Attack � Sql Injection
+
+Type: Web Attack � S
+
+================================================================================
+END OF REPORT
+================================================================================

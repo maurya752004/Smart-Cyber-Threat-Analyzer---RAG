@@ -1,0 +1,172 @@
+================================================================================
+THREAT INTELLIGENCE ANALYSIS REPORT
+================================================================================
+
+📋 Query: How do we protect against DDoS?
+🕐 Generated: 2026-02-05T20:28:02.214266
+🎯 Relevant Threats Found: 3
+
+--------------------------------------------------------------------------------
+THREAT SOURCES (Retrieved from Database)
+--------------------------------------------------------------------------------
+
+1. Distributed Denial of Service
+   • Type: DDoS
+   • Risk Level: Critical
+   • Relevance Score: 54.46%
+
+2. Distributed Denial of Service
+   • Type: DDoS
+   • Risk Level: Critical
+   • Relevance Score: 54.46%
+
+3. Distributed Denial of Service
+   • Type: DDoS
+   • Risk Level: Critical
+   • Relevance Score: 54.46%
+
+================================================================================
+📋 EXECUTIVE SUMMARY
+================================================================================
+
+ails to target system resources, bypassing firewall
+
+Threat 2:  Name: Distributed Denial of Service
+
+Threat 1:  Name: Distributed Denial of Service Type: DDoS
+
+Threat 2:  Name: Distributed Denial of Service Type: DDoS Mitigation: Deploy DDoS mails to target system resources, bypassing firewall
+
+Threat 3:  Name: Distributed Denial of Service
+
+Threat 1:  Name: Distributed Denial of Service Type: DDoS Mitigation: Deploy DDoS mails to target system resources, bypassing firewall
+
+Threat 3:  Name: Distributed Denial of Service
+
+Threat 1:  Name: Distributed Denial of Service Type: DDoS Mitigation: Deploy DDoS mails to target system resources, bypassing firewall
+
+Threat 4:  Name: Distributed Denial of Service
+
+Threat 1:  Name: Distributed Denial of Service Type: DDoS Mitigation: Deploy DDoS mails to target system resources, bypassing firewall
+
+Threat 4:  Name: Distributed Denial of Service
+
+Threat 1:  Name: Distributed Denial
+
+================================================================================
+⚠️  THREAT IMPACT ASSESSMENT
+================================================================================
+
+ng attack, or other mitigation techniques.
+
+Threat 2:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 3:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 4:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 5:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 6:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 7:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack attempting to overwhelm target resources with traffic from multiple sources. Characterized by high packet rates and flow volume....
+
+Threat 8:
+
+Name: Distributed Denial of Service
+
+Type: DDoS
+
+Threat: Critical  Description: Distributed Denial of Service attack
+
+================================================================================
+🛡️  MITIGATION STRATEGIES
+================================================================================
+
+...
+
+Threat 2:
+
+Name: DDoS
+
+Type: DDoS
+
+Threat: Critical
+
+Description: DDoS is a type of DDoS attack that is designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password. DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password.
+
+Threat 3:
+
+Name: DDoS
+
+Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password. DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password.
+
+Threat 4:
+
+Name: DDoS
+
+Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password. DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password.
+
+Threat 5:
+
+Name: DDoS
+
+Type: DDoS
+
+Threat: Critical
+
+Description: DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password. DDoS attacks are designed to disrupt the network of a network node, where a malicious computer or computer application has access to information, including a user name and password.
+
+Threat 6:
+
+Name: DDoS
+
+Type:
+
+================================================================================
+END OF REPORT
+================================================================================
